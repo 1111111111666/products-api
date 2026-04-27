@@ -1,0 +1,15 @@
+[
+    {
+        "id":1,
+        "title": "Клава крутая",
+        "price": 3500,
+        "inStock": true
+    },
+    {
+        "id":2,
+        "title": "Мышка",
+        "price": 1500,
+        "inStock": true
+    }
+]
+
